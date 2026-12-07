@@ -1,0 +1,15 @@
+{
+  "title": "Sorry Generator", "description": "Turn your three-week reply delay into a tiny theatrical apology.",
+  "eyebrow": "THE LATE REPLY DEPARTMENT", "headline": "A tiny apology for a very long silence.",
+  "intro": "Paste the message you forgot. Pick your level of drama. We shall say no more about it.",
+  "nameLabel": "Who are we apologizing to?", "namePlaceholder": "Their name, if you remember it",
+  "messageLabel": "The message you left on read", "messagePlaceholder": "Paste it here, or leave blank for a general apology...",
+  "latenessLabel": "How late are we?", "hours": "A few hours", "day": "A day", "week": "A week", "month": "A month", "year": "A year", "lost": "Lost count",
+  "styleLabel": "Choose your apology persona", "knight": "Noble Knight", "grandmother": "Disappointed Grandma", "pirate": "Shipwrecked Pirate",
+  "generate": "Write my apology", "copy": "Copy apology", "share": "Share", "regenerate": "Another one", "anotherStyle": "Try another style",
+  "copied": "Copied. Now never mention it again.", "copyFail": "Could not copy automatically. Select and copy the text.", "shareTitle": "My very late apology",
+  "resultLabel": "Your apology", "footer": "No messages are stored. No friendships were repaired.", "github": "GitHub project",
+  "emptyName": "Friend", "emptyMessage": "your message", "needGenerate": "Write the apology first, then the theatrics begin.",
+  "themeLight": "Switch to light mode", "themeDark": "Switch to dark mode", "langLabel": "Language", "dateLine": "OFFICIALLY OVERDUE",
+  "styles": {"knight": "Noble Knight", "grandmother": "Disappointed Grandma", "pirate": "Shipwrecked Pirate"}
+}

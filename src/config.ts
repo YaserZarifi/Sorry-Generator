@@ -1,0 +1,11 @@
+export { languages, languageInfo } from './languages';
+export type { Language } from './languages';
+export const styles = ['knight', 'grandmother', 'pirate'] as const;
+export type StyleId = (typeof styles)[number];
+export const lateness = ['hours', 'day', 'week', 'month', 'year', 'lost'] as const;
+export type Lateness = (typeof lateness)[number];
+type LocaleModule = { default: Record<string, any> };
+const uiFiles = import.meta.glob<LocaleModule>('./i18n/*.json');
+const contentFiles = import.meta.glob<LocaleModule>('./content/*.json');
+export const loadUi = (language: Language) => uiFiles[`./i18n/${language}.json`]();
+export const loadContent = (language: Language) => contentFiles[`./content/${language}.json`]();
