@@ -1,4 +1,4 @@
-import { lateness, type Lateness, type StyleId } from './config';
+import { lateness, type Lateness, type StyleId } from './constants';
 
 export type Pools = Record<string, any>;
 export type ApologyInput = { name?: string; fallbackName?: string; message?: string; level: Lateness; style: StyleId; direction?: 'ltr' | 'rtl' };

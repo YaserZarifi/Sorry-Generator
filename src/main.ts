@@ -1,5 +1,6 @@
 import './style.css';
-import { lateness, loadContent, loadUi, styles, type Lateness, type StyleId } from './config';
+import { loadContent, loadUi } from './config';
+import { lateness, styles, type Lateness, type StyleId } from './constants';
 import { languageInfo, languages, type Language } from './languages';
 import { generateApology, type PickMemory } from './generator';
 
