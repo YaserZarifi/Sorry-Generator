@@ -6,7 +6,7 @@ import es from '../src/content/es.json';
 import fa from '../src/content/fa.json';
 import fr from '../src/content/fr.json';
 import hi from '../src/content/hi.json';
-import it from '../src/content/it.json';
+import itLocale from '../src/content/it.json';
 import prs from '../src/content/prs.json';
 import pt from '../src/content/pt.json';
 import ru from '../src/content/ru.json';
@@ -38,7 +38,7 @@ describe('apology generator', () => {
   });
 
   it('has enough localized pool combinations for at least thirty different results', () => {
-    const catalogs = { en, fa, prs, ru, es, de, ar, pt, fr, zh, hi, it };
+    const catalogs = { en, fa, prs, ru, es, de, ar, pt, fr, zh, hi, it: itLocale };
     for (const [language, catalog] of Object.entries(catalogs)) {
       const distinct = new Set<string>();
       for (let seed = 0; seed < 50; seed++) {

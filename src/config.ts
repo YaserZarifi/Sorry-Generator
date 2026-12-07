@@ -1,3 +1,4 @@
+import type { Language } from './languages';
 export { languages, languageInfo } from './languages';
 export type { Language } from './languages';
 type LocaleModule = { default: Record<string, any> };
